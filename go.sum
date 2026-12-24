@@ -4,8 +4,8 @@ github.com/go-composites/error v0.0.0-20261221005537-a63d09d9f61a h1:6LdW52ysEtV
 github.com/go-composites/error v0.0.0-20261221005537-a63d09d9f61a/go.mod h1:IfUKhHwKMlqO1h1v/7cc69PgiRdizi7xCq7CJ5w4s9o=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 h1:4BbtLIZsz6k1Rbi5/9gQbJ0GkvtesOi8/ouz2YVpEhM=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76/go.mod h1:LDeybE7/67ZQOTbvo/ciq0kGnmJ/0cJuXJKJLXcG01g=
-github.com/go-composites/result v0.0.0-20261220002408-c9125837d234 h1:QW8YAt93GX7Wr5aP4w7GS/eQMLYPgr+xaXnxWD1zV9s=
-github.com/go-composites/result v0.0.0-20261220002408-c9125837d234/go.mod h1:kedHpTLpThfJRthAGpc1LGNkixoXY6W4BqjioNvGUx4=
+github.com/go-composites/result v0.0.0-20261223015924-82d5df1de867 h1:w6BONGGSHmCCMTQk/ubQiLJBvVJgCwfqpy/InHK1WyI=
+github.com/go-composites/result v0.0.0-20261223015924-82d5df1de867/go.mod h1:O/edGyDssJXnCYr/fKwQ2ynN3Y9SCXrU1A6QS3OTUPY=
 github.com/go-logr/logr v1.4.4 h1:tG4xh9yMsRCAiodLVTxyrkzSZ9+o0L1Kg/+cPVcbP/8=
 github.com/go-logr/logr v1.4.4/go.mod h1:9T104GzyrTigFIr8wt5mBrctHMim0Nb2HLGrmQ40KvY=
 github.com/go-task/slim-sprig/v3 v3.0.0 h1:sUs3vkvUymDpBKi3qH1YSqBQk9+9D/8M2mN1vB6EwHI=
